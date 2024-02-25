@@ -1,0 +1,1 @@
+Method is defined multiple times in the same file.

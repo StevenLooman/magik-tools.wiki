@@ -1,0 +1,1 @@
+Give variable a descriptive name, consisting of a least three characters (excluding prefix.)
