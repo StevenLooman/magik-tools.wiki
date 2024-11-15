@@ -4,8 +4,8 @@ If a local variable is declared but not used, it is dead code and should be remo
     
     
     _method exemplar.hello(name):
-        _local message << "Hello " + name  # Unused variable
-        print("Hello " + name)
+      _local message << "Hello " + name  # Unused variable
+      print("Hello " + name)
     _endmethod
     
 
@@ -13,8 +13,8 @@ If a local variable is declared but not used, it is dead code and should be remo
     
     
     _method exemplar.hello(name):
-        _local message = "Hello " + name
-        print(message)
+      _local message = "Hello " + name
+      print(message)
     _endmethod
     
 

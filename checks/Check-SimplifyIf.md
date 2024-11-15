@@ -5,12 +5,12 @@ This if-statement can be simplified.
     
     _if a
     _then
-        ...
+      ...
     _else
-        _if b
-        _then
-            ...
-        _endif
+      _if b
+      _then
+        ...
+      _endif
     _endif
     
 
@@ -19,10 +19,10 @@ This if-statement can be simplified.
     
     _if a
     _then
-        ...
+      ...
     _elif b
     _then
-        ...
+      ...
     _endif
     
 

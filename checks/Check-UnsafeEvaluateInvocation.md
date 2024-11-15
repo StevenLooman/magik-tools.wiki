@@ -5,13 +5,13 @@ The method `unsafe_evaluate()` is unsafe to use. The evaluated string might have
 ## Noncompliant Code Examples
     
     
-        # Smallworld 5.2.10 and up.
-        "write('hello')".unsafe_evaluate()
+    # Smallworld 5.2.10 and up.
+    "write('hello')".unsafe_evaluate()
     
     
     
-        # Pre Smallworld 5.2.10.
-        "write('hello')".evaluate()
+    # Pre Smallworld 5.2.10.
+    "write('hello')".evaluate()
     
 
 The above example simpy writes "hello" to the terminal. However, one can have more malicious intent and make unexpected changes to the database or environment Smallworld runs in, for example.
