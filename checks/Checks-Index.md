@@ -10,6 +10,8 @@ Checks available:
 
 [[FileMethodCount|Check-FileMethodCount]]
 
+[[FileMustStartWithPackageStatement|Check-FileMustStartWithPackageStatement]]
+
 [[FileNotInLoadList|Check-FileNotInLoadList]]
 
 [[ForbiddenCall|Check-ForbiddenCall]]
