@@ -1,6 +1,6 @@
 Improve formatting.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     {1   ,2}

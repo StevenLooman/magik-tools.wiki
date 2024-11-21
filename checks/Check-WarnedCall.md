@@ -1,6 +1,6 @@
 Warned call.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     write(variable)

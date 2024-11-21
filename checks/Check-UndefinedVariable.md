@@ -1,6 +1,6 @@
 The prefixed variable indicates it should have been declared in the local scope, but was used as a global.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     _method object.do_something()
@@ -8,7 +8,7 @@ The prefixed variable indicates it should have been declared in the local scope,
     _endmethod
     
 
-## Compliant Solution
+## Compliant Code Example
     
     
     _method object.do_something()

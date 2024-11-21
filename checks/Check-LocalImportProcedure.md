@@ -1,6 +1,6 @@
-Possibly meant _import instead of _local.
+Possibly meant `_import` instead of `_local`.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     _method a.m()
@@ -12,7 +12,7 @@ Possibly meant _import instead of _local.
     _endmethod
     
 
-## Compliant Solution
+## Compliant Code Example
     
     
     _method a.m()

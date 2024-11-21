@@ -1,6 +1,6 @@
 Forbidden usage of global.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     _dynamic !current_grs! << grs

@@ -1,6 +1,6 @@
 This if-statement can be simplified.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     _if a
@@ -14,7 +14,7 @@ This if-statement can be simplified.
     _endif
     
 
-## Compliant Solution
+## Compliant Code Example
     
     
     _if a

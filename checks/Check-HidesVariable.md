@@ -1,6 +1,6 @@
 Variable definition hides another variable with the same name.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     _local x << 10

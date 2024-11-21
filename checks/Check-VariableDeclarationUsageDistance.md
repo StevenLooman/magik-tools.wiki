@@ -1,6 +1,6 @@
 Distance between a variable declaration and its first usage.
 
-## Noncompliant Code Example, max distance is 5
+## Non-compliant Code Example, max distance is 5
     
     
     _local a << 10

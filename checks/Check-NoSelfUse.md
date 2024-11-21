@@ -1,8 +1,8 @@
 No self usage.
 
-When _self is not used, should this actually be a method? This **might** incidate a design issue, although this not always have to be the case.
+When `_self` is not used, should this actually be a method? This **might** incidate a design issue, although this not always have to be the case.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     _method exemplar.write_info()

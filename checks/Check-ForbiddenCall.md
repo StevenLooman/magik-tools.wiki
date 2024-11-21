@@ -1,6 +1,6 @@
 Forbidden call.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     print(variable)

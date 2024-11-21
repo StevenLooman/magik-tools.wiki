@@ -1,6 +1,6 @@
 Import missing definition.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     _method examplar.method
