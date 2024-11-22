@@ -16,5 +16,11 @@ A non-compliant code exemplar can be as follows, when it is forbidden to inherit
         {},
         :rwo_record)
     
+## Options
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+| Option | Default value | Description |
+|--------|---------------|-------------|
+| forbidden-inheritance.forbidden-parents |  | Forbidden parents to inherit from, separated by ',' |
+
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

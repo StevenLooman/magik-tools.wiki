@@ -35,5 +35,11 @@ If you have enabled checking the parameters as well, you should use all paramete
       print(message)
     _endmethod
     
+## Options
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+| Option | Default value | Description |
+|--------|---------------|-------------|
+| unused-variable.check-parameters | false | Check for unused parameters |
+
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

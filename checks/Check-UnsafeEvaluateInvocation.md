@@ -32,4 +32,5 @@ This evaluates the expression within a sandbox that does not allow access to glo
     write_string(%{, "'hello'", %}).sandboxed_evaluate()
     
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

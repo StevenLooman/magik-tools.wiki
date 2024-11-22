@@ -11,5 +11,11 @@ Methods/Procedures should not have too many parameters.
     _proc@example_proc(p1, p2, p3, p4, p5, p6, p7)
     _endproc
     
+## Options
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+| Option | Default value | Description |
+|--------|---------------|-------------|
+| parameter-count.max-parameter-count | 6 | Maximum number of parameters for a method or procedure |
+
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.
