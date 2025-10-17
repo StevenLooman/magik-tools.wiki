@@ -11,12 +11,6 @@ Distance between a variable declaration and its first usage.
     do_something_unrelated()  # distance to a is 5
     show(a)                   # distance to a is 6
     
-## Options
-
-| Option | Default value | Description |
-|--------|---------------|-------------|
-| variable-declaration-usage-distance.max-distance | 5 | Maximum distance between declaration and usage |
-| variable-declaration-usage-distance.ignore-constants | true | Ignore declared constants |
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

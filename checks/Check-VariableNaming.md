@@ -15,13 +15,6 @@ Give variable a proper descriptive name, consisting of a least 3 characters and 
     _local index << 1
     _local total << 1
     
-## Options
-
-| Option | Default value | Description |
-|--------|---------------|-------------|
-| variable-naming.min-length | 3 | Minimum number of characters for a variable name |
-| variable-naming.max-length | 32 | Maximum number of characters for a variable name |
-| variable-naming.whitelist | x,  y,  z,  id | Whitelist of variable names to allow/ignore, separated by ',' |
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.
