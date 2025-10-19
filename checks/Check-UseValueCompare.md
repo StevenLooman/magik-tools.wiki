@@ -1,4 +1,4 @@
-Compare strings and bignums with the equality-operators, instead of the `_is`/`_isnt` operators.
+Compare strings, bignums, and floats with the equality-operators, instead of the `_is`/`_isnt` operators.
 
 ## Non-compliant Code Example
     
