@@ -1,10 +1,10 @@
-Do not use the method `unsafe_evaluate()`.
+<!-- markdownlint-disable MD013 MD024 -->
+# `unsafe-evaluate-invocation` - Do not use the method `unsafe_evaluate()`
 
 The method `unsafe_evaluate()` is unsafe to use. The evaluated string might have unintended side effects.
 
 ## Non-compliant Code Examples
-    
-    
+
     # Smallworld 5.2.10 and up.
     "write('hello')".unsafe_evaluate()
     write_string(%{, "'hello'", %}).unsafe_evaluate()
@@ -25,8 +25,7 @@ In case there is no other option than to evaluate input, the method `sandboxed_e
 This evaluates the expression within a sandbox that does not allow access to global values. This eliminates the possibility of accessing session state or variables.
 
 ## Compliant Code Examples
-    
-    
+
     # Smallworld 5.2.10 and up.
     "write('hello')".pickle()
     write_string(%{, "'hello'", %}).sandboxed_evaluate()

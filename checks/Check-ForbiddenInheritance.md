@@ -1,4 +1,5 @@
-## Forbidden inheritance.
+<!-- markdownlint-disable MD013 MD024 -->
+# `forbidden-inheritance` - ## Forbidden inheritance
 
 Forbidden to in herit from specific exemplars.
 
@@ -9,13 +10,18 @@ Please do note that it might be required to add both the `sw` and `user` package
 ## Non-compliant Code Example
 
 A non-compliant code exemplar can be as follows, when it is forbidden to inherit from `sw:rwo_record`.
-    
-    
+
     def_slotted_exemplar(
         :test_exemplar,
         {},
         :rwo_record)
     
+
+## Options
+
+| Option | Default value | Description |
+|--------|---------------|-------------|
+| forbidden-inheritance.forbidden-parents |  | Forbidden parents to inherit from, separated by ',' |
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.
