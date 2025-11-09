@@ -25,6 +25,9 @@
 - **[no-self-use](Check-NoSelfUse)**
 - **[no-statement-after-body-exit](Check-NoStatementAfterBodyExit)**
 - **[parameter-count](Check-ParameterCount)**
+- **[pragma-does-not-include-module-name-in-topics](Check-PragmaDoesNotIncludeModuleNameInTopics)**
+- **[pragma-does-not-include-product-name-in-topics](Check-PragmaDoesNotIncludeProductNameInTopics)**
+- **[pragma-does-not-include-topic-in-topics](Check-PragmaDoesNotIncludeTopicInTopics)**
 - **[pragma-invalid-classify-level](Check-PragmaInvalidClassifyLevel)**
 - **[pragma-invalid-usage](Check-PragmaInvalidUsage)**
 - **[scope-count](Check-ScopeCount)**
