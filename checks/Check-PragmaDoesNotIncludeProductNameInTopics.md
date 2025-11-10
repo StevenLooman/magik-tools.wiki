@@ -1,9 +1,14 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `pragma-does-not-include-product-name-in-topics` - Pragma does not contain the product name in the topics
 
-Given the next product.def:
+Given the next `product.def`:
 
-` example_product layered_product description Example product end `
+    example_product layered_product
+    
+    description
+     Example product
+    end
+    
 
 ## Non-compliant Code Example
 
