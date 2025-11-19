@@ -80,5 +80,10 @@
 - **[product-def-name-does-not-match-directory-name](Check-ProductDefNameDoesNotMatchDirectoryName)**
 - **[product-def-syntax-error](Check-ProductDefSyntaxError)**
 
+## Load list checks
+
+- **[load-list-entry-exists](Check-LoadListEntryExists)**
+- **[load-list-syntax-error](Check-LoadListSyntaxError)**
+
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.
