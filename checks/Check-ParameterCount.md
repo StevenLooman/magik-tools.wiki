@@ -15,7 +15,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | parameter-count.max-parameter-count | 6 | Maximum number of parameters for a method or procedure |
 
 > [!NOTE]

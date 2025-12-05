@@ -4,7 +4,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | variable-count.max-variable-count | 8 | Maximum number of variables in method |
 
 > [!NOTE]

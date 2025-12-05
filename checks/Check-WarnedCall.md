@@ -11,7 +11,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | warned-call.warned-calls | write(),  sw:write(),  remex(),  sw:remex(),  remove_exemplar(),  sw:remove_exemplar() | List of Warned calls, separated by ',' |
 
 > [!NOTE]

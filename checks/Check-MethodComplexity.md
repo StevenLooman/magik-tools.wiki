@@ -6,7 +6,7 @@ Complex code may perform poorly and can be difficult to test thoroughly.
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | method-complexity.max-complexity | 10 | Maximum complexity of method by the McCabe definition |
 
 > [!NOTE]

@@ -4,7 +4,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | commented-code.min-lines | 3 | Minimum number of commented lines |
 
 > [!NOTE]

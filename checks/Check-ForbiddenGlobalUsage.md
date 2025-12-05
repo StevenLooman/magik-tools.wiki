@@ -9,7 +9,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | forbidden-global-usage.forbidden-globals | !current_grs!,  sw:!current_grs! | List of forbidden globals, separated by ',' |
 
 > [!NOTE]

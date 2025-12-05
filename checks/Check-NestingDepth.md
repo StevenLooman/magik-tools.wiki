@@ -43,7 +43,7 @@ Deeply nested code may perform poorly, is difficult to understand and can be dif
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | nesting-depth.max-nesting-depth | 3 | Maximum nesting depth |
 | nesting-depth.count-early-return-as-nesting-depth | true | Count early return as nesting depth |
 

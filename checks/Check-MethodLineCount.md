@@ -4,7 +4,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | method-line-count.max-length | 35 | Maximum length of method in lines without white lines and comment lines |
 
 > [!NOTE]

@@ -12,7 +12,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | todo-comment.forbidden-comment-words | TODO,  FIXME,  HACK,  NOTE,  TEMP,  XXX | List of forbidden words, separated by ',', case sensitive |
 
 > [!NOTE]

@@ -4,7 +4,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | scope-count.max-scope-count | 25 | Maximum number of entries in scope |
 
 > [!NOTE]

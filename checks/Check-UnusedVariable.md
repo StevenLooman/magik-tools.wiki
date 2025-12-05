@@ -36,7 +36,7 @@ If you have enabled checking the parameters as well, you should use all paramete
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | unused-variable.check-parameters | false | Check for unused parameters |
 
 > [!NOTE]

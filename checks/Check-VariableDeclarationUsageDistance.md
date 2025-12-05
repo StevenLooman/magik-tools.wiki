@@ -15,7 +15,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | variable-declaration-usage-distance.max-distance | 5 | Maximum distance between declaration and usage |
 | variable-declaration-usage-distance.ignore-constants | true | Ignore declared constants |
 

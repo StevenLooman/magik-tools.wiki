@@ -6,7 +6,7 @@ Too many methods in a file is an indication that the unit is too complex. Consid
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | file-method-count.max-method-count | 10 | Maximum number of methods in file |
 
 > [!NOTE]

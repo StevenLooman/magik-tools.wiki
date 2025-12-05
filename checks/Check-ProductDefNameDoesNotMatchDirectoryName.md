@@ -4,7 +4,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | product-def-name-does-not-match-directory-name.ignored-directory-names | config,  tests,  unit_tests | List of ignored directory names, separated by ',' |
 
 > [!NOTE]

@@ -24,7 +24,7 @@ Note that parameters must occur in uppercase in the method documentation.
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | sw-method-doc.allow-blank-method-doc | false | Allow blank method doc |
 
 > [!NOTE]

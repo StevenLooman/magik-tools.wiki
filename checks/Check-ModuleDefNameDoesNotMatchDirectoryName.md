@@ -4,7 +4,7 @@
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | module-def-name-does-not-match-directory-name.ignored-directory-names | magik_sessions | List of ignored directory names, separated by ',' |
 
 > [!NOTE]

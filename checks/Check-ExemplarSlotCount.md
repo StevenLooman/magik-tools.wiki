@@ -6,7 +6,7 @@ Too many slots is an indication that an exemplar is having multiple responsibili
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
+| --- | --- | --- |
 | exemplar-slot-count.max-slot-count | 10 | Maximum number of slots for an exemplar |
 
 > [!NOTE]

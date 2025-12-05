@@ -22,8 +22,8 @@ Given the next configuration:
 ## Options
 
 | Option | Default value | Description |
-|--------|---------------|-------------|
-| pragma-does-not-include-topic-in-topics.topics |  | List of topics, separated by ',' |
+| --- | --- | --- |
+| pragma-does-not-include-topic-in-topics.topics | | List of topics, separated by ',' |
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.
