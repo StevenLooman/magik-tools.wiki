@@ -3,10 +3,10 @@
 
 Given the next `module.def`:
 
-    example_module 1
+    example_module        1
     
     description
-     Example module
+            Example module
     end
     
 

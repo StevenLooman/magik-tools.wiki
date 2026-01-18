@@ -63,6 +63,7 @@
 - **[module-required-for-global](Check-ModuleRequiredForGlobal)**
 - **[slot-exists](Check-SlotExists)**
 - **[sw-char16vector-evaluate-invocation](Check-SwChar16VectorEvaluateInvocation)**
+- **[system-command-use-simple-vector](Check-SystemCommandUseSimpleVector)**
 - **[type-doc-type-exists](Check-TypeDocTypeExists)**
 - **[undefined-method-call-result](Check-UndefinedMethodCallResult)**
 

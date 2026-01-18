@@ -6,7 +6,7 @@ Given the next `product.def`:
     example_product layered_product
     
     description
-     Example product
+            Example product
     end
     
 
