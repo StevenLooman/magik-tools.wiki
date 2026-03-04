@@ -38,6 +38,7 @@
 - **[todo-comment](Check-TodoComment)**
 - **[trailing-whitespace](Check-TrailingWhitespace)**
 - **[type-doc](Check-TypeDoc)**
+- **[type-doc-mixed-generics](Check-TypeDocMixedGenerics)**
 - **[undefined-variable](Check-UndefinedVariable)**
 - **[unsafe-evaluate-invocation](Check-UnsafeEvaluateInvocation)**
 - **[unused-variable](Check-UnusedVariable)**
