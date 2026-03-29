@@ -4,10 +4,10 @@
 
 To install the Magik Language Server in VSCode you need the following:
 
-* VSCode 1.59.0 or higher
-* Java Runtime Environment/Java Development Kit 17 or higher
-* The VSIX from the latest release on the [releases](https://github.com/StevenLooman/magik-tools/releases) page from magik-tools
-* The [sw\_type\_dumper](https://github.com/StevenLooman/magik-tools/tree/develop/sw_type_dumper) from magik-tools
+*   VSCode 1.59.0 or higher
+*   Java Runtime Environment/Java Development Kit 17 or higher
+*   The VSIX from the latest release on the [releases](https://github.com/StevenLooman/magik-tools/releases) page from magik-tools
+*   The [sw\_type\_dumper](https://github.com/StevenLooman/magik-tools/tree/develop/sw_type_dumper) from magik-tools
 
 ## Installation
 
@@ -23,9 +23,9 @@ Note that you can see the logging of the Magik language server in the (lower) `O
 
 Although the extension now "knows" your Magik sources (i.e., it has indexed the sources to find exemplar definitions, methods, etc), it does not know about the Smallworld product(s) itself. Go to the VSCode Settings again (`Ctrl` + `,`), and search for setting `magik.productDirs`. Here, add the paths to you Smallworld products. For example, adding paths to the `core`, `sw_core`, and `design_manager` products:
 
-* `/opt/smallworld-5.3.4/core`
-* `/opt/smallworld-5.3.4/core/sw_core`
-* `/opt/smallworld-5.3.4/design_manager`
+*   `/opt/smallworld-5.3.4/core`
+*   `/opt/smallworld-5.3.4/core/sw_core`
+*   `/opt/smallworld-5.3.4/design_manager`
 
 The path to your Smallworld installation will most likely differ, update the paths accordingly.
 
@@ -33,9 +33,9 @@ A restart might be required to notify the Magik language server of these new pro
 
 Finally, to be able to start a Smallworld session from VSCode, be sure to set the following settings:
 
-* `magik.aliases`: Path to your gis\_aliases file.
-* `magik.environment`: Path to your environment/enviroment.bat/environment.cmd file.
-* `magik.smallworldGis`: Path to your Smallworld/core installation.
+*   `magik.aliases`: Path to your gis\_aliases file.
+*   `magik.environment`: Path to your environment/enviroment.bat/environment.cmd file.
+*   `magik.smallworldGis`: Path to your Smallworld/core installation.
 
 ### Dumping Smallworld types from a base/swaf session
 

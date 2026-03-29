@@ -163,15 +163,15 @@ Note that in case of simple values, the language server is able to determine the
 
 Usually one does not have access to the Smallworld sources and/or are not able to change existing files. Thus, the inline documentation cannot be edited and the language server will now know about the parameters types and returned types. In this case, you can create a type database. This is a `.jsonl` file containing a json document on each line. The database can contain information about:
 
-* products
-* modules
-* packages
-* types (exemplars)
-* globals
-* methods
-* procedures
-* conditions
-* binary operators
+*   products
+*   modules
+*   packages
+*   types (exemplars)
+*   globals
+*   methods
+*   procedures
+*   conditions
+*   binary operators
 
 A few example entries:
 
