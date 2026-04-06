@@ -17,6 +17,8 @@
     _endmethod
     
 
+## Non-compliant Code Example
+
 If you have enabled checking the parameters as well, you should use all parameters as well.
 
     _method exemplar.hello(name) # name is an unused parameter

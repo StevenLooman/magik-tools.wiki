@@ -8,7 +8,7 @@ For more information on how to write good TypeDoc, view the [Wiki](https://githu
     _method object.do_something(param1)
       ## This method does something.
       ## Then it returns _true.
-      return _true
+      _return _true
     _endmethod
     
 
