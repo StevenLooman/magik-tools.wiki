@@ -17,7 +17,7 @@ For more information on how to write good TypeDoc, view the [Wiki](https://githu
     _method object.do_something(param1)
       ## This method does something.
       ## @param {sw:char16_vector} param1 This parameter is used to do domething.
-      ## @return {sw:true|sw:false} True if successful, false if not.
+      ## @return {sw:false} True if successful, false if not.
       _return _true
     _endmethod
     
