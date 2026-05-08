@@ -1,5 +1,5 @@
 <!-- markdownlint-disable MD013 MD024 -->
-# `method-argument-count-matches-parameter-count` - Method argument count matches parameter count
+# `invocation-argument-count-matches-parameter-count` - Invocation argument count matches parameter count
 
 ## Explanation
 
@@ -13,7 +13,7 @@
     $
     
 
-The example above shows a call to method
+The example above shows an invocation of
 
     a.m()
 
@@ -21,7 +21,7 @@ The example above shows a call to method
 
     param2
 
-when calling the method.
+.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

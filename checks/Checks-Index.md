@@ -50,22 +50,28 @@
 
 ## Magik typed checks
 
+- **[abstract-method-not-implemented](Check-AbstractMethodNotImplemented)**
 - **[assigned-type-does-not-match-slot-type](Check-AssignedTypeDoesNotMatchSlotType)**
+- **[binary-operator-type-mismatch](Check-BinaryOperatorTypeMismatch)**
+- **[callable-return-types-match-doc](Check-CallableReturnTypesMatchDoc)**
 - **[compared-types-do-not-match](Check-ComparedTypesDoNotMatch)**
 - **[conditional-expression-is-false](Check-ConditionalExpressionIsFalse)**
 - **[deprecated-method-usage](Check-DeprecatedMethodUsage)**
 - **[deprecated-type-usage](Check-DeprecatedTypeUsage)**
 - **[global-exists](Check-GlobalExists)**
-- **[method-argument-count-matches-parameter-count](Check-MethodArgumentCountMatchesParameterCount)**
-- **[method-argument-type-matches-parameter-type](Check-MethodArgumentTypeMatchesParameterType)**
+- **[invocation-argument-count-matches-parameter-count](Check-InvocationArgumentCountMatchesParameterCount)**
+- **[invocation-argument-type-matches-parameter-type](Check-InvocationArgumentTypeMatchesParameterType)**
+- **[iter-callable-yield-types-match-doc](Check-IterCallableYieldTypesMatchDoc)**
 - **[method-exists](Check-MethodExists)**
 - **[method-is-public](Check-MethodIsPublic)**
-- **[method-return-types-match-doc](Check-MethodReturnTypesMatchDoc)**
 - **[module-required-for-global](Check-ModuleRequiredForGlobal)**
+- **[multiple-assignment-count-mismatch](Check-MultipleAssignmentCountMismatch)**
 - **[slot-exists](Check-SlotExists)**
+- **[super-method-exists](Check-SuperMethodExists)**
 - **[sw-char16vector-evaluate-invocation](Check-SwChar16VectorEvaluateInvocation)**
 - **[system-command-use-simple-vector](Check-SystemCommandUseSimpleVector)**
 - **[type-doc-type-exists](Check-TypeDocTypeExists)**
+- **[unary-operator-type-mismatch](Check-UnaryOperatorTypeMismatch)**
 - **[undefined-method-call-result](Check-UndefinedMethodCallResult)**
 
 ## module.def checks

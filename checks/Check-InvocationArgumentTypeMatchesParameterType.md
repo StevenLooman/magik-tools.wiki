@@ -1,5 +1,5 @@
 <!-- markdownlint-disable MD013 MD024 -->
-# `method-argument-type-matches-parameter-type` - Argument type does not match parameter type
+# `invocation-argument-type-matches-parameter-type` - Invocation argument type does not match parameter type
 
 ## Explanation
 
@@ -15,11 +15,11 @@
     $
     
 
-The method
+The invocation
 
     a.m()
 
-is called with arguments of type
+uses arguments of type
 
     sw:integer
 
@@ -27,11 +27,11 @@ and
 
     sw:symbol
 
-, while the method expects
+, while the callable expects
 
     sw:integer
 
-twice, as per method doc.
+twice, as documented.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.
