@@ -271,7 +271,7 @@ $
 
 Unary operators in Magik are actually converted to method calls. For example, when you negate a number, for example `_local num << 10; _local num_neg << -num`, actually the method `negated` is called. As such, when the reasoner knows this method, it can infer the return type.
 
-Binary operators have to be explictly registered. These can either be read from the inline documentation, such as the next listing, or via the type database.
+Binary operators have to be explicitly registered. These can either be read from the inline documentation, such as the next listing, or via the type database.
 
 ```magik
 define_binary_operator_case(
@@ -284,33 +284,6 @@ define_binary_operator_case(
     _return text_ex_a.equals?(text_ex_b)
   _endproc)
 ```
-
-The reasoner has the intelligence to infer the types in case of an if with `is_kind_of?()`, and optionally a `_return` in that if-block:
-
-```magik
-_pragma(classify_level=basic,topic=demo)
-_method test_ex.test_method(_optional num)
-  ## Test method.
-  ## @param {sw:integer} num The first parameter, expected to be a number.
-  ## @return {sw:integer} Returned value.
-
-  # The parameter `num` can be either a `sw:integer` or `sw:unset`.
-
-  _if num.is_kind_of?(sw:integer)
-  _then
-    # The reasoner sees the `is_kind_of?()` call and infers that,
-    # in this if-block, the type must be of type `sw:integer`.
-    _return num / 10
-  _endif
-
-  # Given that the previous if tested with a `is_kind_of()` and the if-block did a `_return`,
-  # the reasoner knows that the type of parameter `num` must be `sw:unset` from here on.
-
-  _return 1
-_endmethod
-```
-
-In this case the type of `num` inside the if-block is `sw:integer`. After this block, the reasoner knows that the type of `num` must be `sw:unset`.
 
 ### Overriding types
 
