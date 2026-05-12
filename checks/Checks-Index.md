@@ -40,6 +40,7 @@
 - **[type-doc](Check-TypeDoc)**
 - **[type-doc-mixed-generics](Check-TypeDocMixedGenerics)**
 - **[undefined-variable](Check-UndefinedVariable)**
+- **[unnamed-procedure](Check-UnnamedProcedure)**
 - **[unsafe-evaluate-invocation](Check-UnsafeEvaluateInvocation)**
 - **[unused-variable](Check-UnusedVariable)**
 - **[use-value-compare](Check-UseValueCompare)**
