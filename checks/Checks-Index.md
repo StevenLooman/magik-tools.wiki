@@ -74,6 +74,8 @@
 - **[type-doc-type-exists](Check-TypeDocTypeExists)**
 - **[unary-operator-type-mismatch](Check-UnaryOperatorTypeMismatch)**
 - **[undefined-method-call-result](Check-UndefinedMethodCallResult)**
+- **[variadic-last-position](Check-VariadicLastPosition)**
+- **[variadic-only-on-return-or-loop](Check-VariadicOnlyOnReturnOrLoop)**
 
 ## module.def checks
 
