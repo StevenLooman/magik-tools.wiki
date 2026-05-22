@@ -73,7 +73,7 @@ Finally, the last parameter, `rest_params`, are expected to be of type `sw:symbo
 
 The methods returns two values, both of `sw:integer` in this case.
 
-### \_param()
+### \_parameter()
 
 Given the dynamic nature of Magik, one can write a method which simply returns the given parameter. For example, the method `sw:unset.default(default)` returns the value of the `default` parameter. An example implementation would be:
 
@@ -81,7 +81,7 @@ Given the dynamic nature of Magik, one can write a method which simply returns t
 _method unset.default(default)
   ## Return the given default value.
   ## @param {sw:object} default Default value.
-  ## @return {_param(default)}
+  ## @return {_parameter(default)}
   _return default
 _endmethod
 ```
