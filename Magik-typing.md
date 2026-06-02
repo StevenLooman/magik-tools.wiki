@@ -90,6 +90,38 @@ This specifies that the parameter `default` is of type `sw:object`. Every object
 
 The returned type is copied from the referenced parameter (`default`). A construct like this allows magik-tools to properly reason as one expects in Magik.
 
+## \_slot
+
+Similar to _parameter(), one can use _slot() to indirectly reference the type of a slot. This is particularly useful when writing slot accessor methods via define_slot_access. For example:
+
+```magik
+_pragma(classify_level=basic, topic=demo)
+## @slot {sw:integer} value_slot An example slot holding an integer.
+def_slotted_exemplar(
+  :test_ex,
+  {
+    {:value_slot, 0}
+  })
+$
+
+_pragma(classify_level=basic, topic=demo)
+_method test_ex.value_slot
+  ## Return the value of slot value_slot.
+  ## @return {_slot(value_slot)}
+  _return .value_slot
+_endmethod
+$
+```
+
+The `_slot(value_slot)` return type tells the reasoner to look up the type from the `@slot` annotation on the exemplar definition. In this case, the returned type will resolve to `sw:integer`.
+
+This construct is most commonly used when using define_slot_access:
+
+```magik
+test_ex.define_slot_access(:value_slot, :write, :public)
+$
+```
+
 ## \_self
 
 The use of `_self` should be preferred over the use of the type (exemplar) itself.
