@@ -92,7 +92,7 @@ The returned type is copied from the referenced parameter (`default`). A constru
 
 ## \_slot()
 
-Similar to _parameter(), one can use _slot() to indirectly reference the type of a slot. This is particularly useful when writing slot accessor methods via define_slot_access. For example:
+Similar to `_parameter()`, one can use `_slot()` to indirectly reference the type of a slot. For example:
 
 ```magik
 _pragma(classify_level=basic, topic=demo)
