@@ -115,7 +115,7 @@ $
 
 The `_slot(value_slot)` return type tells the reasoner to look up the type from the `@slot` annotation on the exemplar definition. In this case, the returned type will resolve to `sw:integer`.
 
-This construct is most commonly used when using define_slot_access:
+This construct is most commonly used when using define\_slot\_access:
 
 ```magik
 test_ex.define_slot_access(:value_slot, :write, :public)

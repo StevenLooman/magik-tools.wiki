@@ -4,17 +4,21 @@
 
 - **[commented-code](Check-CommentedCode)**
 - **[duplicate-method-in-file](Check-DuplicateMethodInFile)**
+- **[emit-in-loop](Check-EmitInLoop)**
+- **[emit-or-leave-result-unused](Check-EmitOrLeaveResultUnused)**
 - **[empty-block](Check-EmptyBlock)**
 - **[exemplar-slot-count](Check-ExemplarSlotCount)**
 - **[file-method-count](Check-FileMethodCount)**
 - **[file-must-start-with-package-statement](Check-FileMustStartWithPackageStatement)**
 - **[file-not-in-load-list](Check-FileNotInLoadList)**
+- **[finally-with-requires-over](Check-FinallyWithRequiresOver)**
 - **[forbidden-call](Check-ForbiddenCall)**
 - **[forbidden-global-usage](Check-ForbiddenGlobalUsage)**
 - **[forbidden-inheritance](Check-ForbiddenInheritance)**
 - **[formatting](Check-Formatting)**
 - **[hides-variable](Check-HidesVariable)**
 - **[import-missing-definition](Check-ImportMissingDefinition)**
+- **[leave-in-protection](Check-LeaveInProtection)**
 - **[lhs-rhs-comparator-equal](Check-LhsRhsComparatorEqual)**
 - **[line-length](Check-LineLength)**
 - **[local-import-procedure](Check-LocalImportProcedure)**
