@@ -71,6 +71,7 @@
 - **[method-is-public](Check-MethodIsPublic)**
 - **[module-required-for-global](Check-ModuleRequiredForGlobal)**
 - **[multiple-assignment-count-mismatch](Check-MultipleAssignmentCountMismatch)**
+- **[slot-default-value-matches-type-doc](Check-SlotDefaultValueMatchesTypeDoc)**
 - **[slot-exists](Check-SlotExists)**
 - **[super-method-exists](Check-SuperMethodExists)**
 - **[sw-char16vector-evaluate-invocation](Check-SwChar16VectorEvaluateInvocation)**
