@@ -10,6 +10,7 @@
 - **[exemplar-slot-count](Check-ExemplarSlotCount)**
 - **[file-method-count](Check-FileMethodCount)**
 - **[file-must-start-with-package-statement](Check-FileMustStartWithPackageStatement)**
+- **[file-must-start-with-text-encoding](Check-FileMustStartWithTextEncoding)**
 - **[file-not-in-load-list](Check-FileNotInLoadList)**
 - **[finally-with-requires-over](Check-FinallyWithRequiresOver)**
 - **[forbidden-call](Check-ForbiddenCall)**
