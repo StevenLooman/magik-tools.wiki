@@ -65,6 +65,7 @@
 - **[deprecated-method-usage](Check-DeprecatedMethodUsage)**
 - **[deprecated-type-usage](Check-DeprecatedTypeUsage)**
 - **[global-exists](Check-GlobalExists)**
+- **[inheritance-cycle](Check-InheritanceCycle)**
 - **[invocation-argument-count-matches-parameter-count](Check-InvocationArgumentCountMatchesParameterCount)**
 - **[invocation-argument-type-matches-parameter-type](Check-InvocationArgumentTypeMatchesParameterType)**
 - **[iter-callable-yield-types-match-doc](Check-IterCallableYieldTypesMatchDoc)**
