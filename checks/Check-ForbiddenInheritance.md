@@ -1,7 +1,5 @@
 <!-- markdownlint-disable MD013 MD024 -->
-# `forbidden-inheritance` - ## Forbidden inheritance
-
-Forbidden to in herit from specific exemplars.
+# `forbidden-inheritance` - Forbidden to inherit from specific exemplars
 
 Software can be structured in such a way that product A provides the base software for the datamodel, product B provides all the GUI related software, and product C provides the headless (job server) tasks. In this case, you want all your record exemplars in product A, as these are used by product B and C.
 

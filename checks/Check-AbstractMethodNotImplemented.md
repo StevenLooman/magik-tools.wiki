@@ -12,23 +12,7 @@
     _endmethod
     
 
-In the above example,
-
-    child
-
-inherits from
-
-    parent
-
-which defines an abstract method
-
-    do_something()
-
-. Since
-
-    child
-
-does not implement this method, calling it will result in a runtime error.
+In the above example, `child` inherits from `parent` which defines an abstract method `do_something()`. Since `child` does not implement this method, calling it will result in a runtime error.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

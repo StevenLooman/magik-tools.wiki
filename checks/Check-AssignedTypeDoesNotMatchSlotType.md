@@ -18,11 +18,7 @@
     $
     
 
-In the above example, in method
-
-    example_exemplar.example_method()
-
-, we are trying to assign an integer value to a slot that is declared as a rope.
+In the above example, in method `example_exemplar.example_method()`, we are trying to assign an integer value to a slot that is declared as a rope.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

@@ -1,5 +1,7 @@
 <!-- markdownlint-disable MD013 MD024 -->
-# `emit-or-leave-result-unused` - An emit (`>>`) or `_leave _with val` statement produces a value, but the value is discarded because the containing construct is used as a standalone statement rather than an expression
+# `emit-or-leave-result-unused` - The result of an emit (`>>`) or `_leave _with` statement is discarded
+
+An emit (`>>`) or `_leave _with val` statement produces a value, but the value is discarded because the containing construct is used as a standalone statement rather than an expression.
 
 `>>` emits a value from the current scope to the parent scope. If that scope is a control structure used as a statement, the emitted value is discarded.
 

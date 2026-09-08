@@ -1,5 +1,7 @@
 <!-- markdownlint-disable MD013 MD024 -->
-# `module-def-required-module-already-in-tests-modules` - Ensure that no module listed in `tests_modules` also appears in `requires`. If a module is listed as `tests_modules`, it is already required implicitly. Adding it to `requires` is redundant
+# `module-def-required-module-already-in-tests-modules` - Module already listed in `tests_modules` should not also be in `requires`
+
+If a module is listed as `tests_modules`, it is already required implicitly. Adding it to `requires` is redundant.
 
 ## Non-compliant Code Example
 

@@ -1,5 +1,7 @@
 <!-- markdownlint-disable MD013 MD024 -->
-# `file-must-start-with-package-statement` - File must start with a `_package`-statement. This ensures the code is loaded into the correct package
+# `file-must-start-with-package-statement` - File must start with a `_package`-statement
+
+This ensures the code is loaded into the correct package.
 
 ## Non-compliant Code Example
 

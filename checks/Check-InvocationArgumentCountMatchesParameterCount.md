@@ -13,15 +13,7 @@
     $
     
 
-The example above shows an invocation of
-
-    a.m()
-
-, but is missing argument
-
-    param2
-
-.
+The example above shows an invocation of `a.m()`, but is missing argument `param2`.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

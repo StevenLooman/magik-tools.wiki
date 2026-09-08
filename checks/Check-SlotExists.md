@@ -17,15 +17,7 @@
     $
     
 
-In the method
-
-    example_exemplar.example_method()
-
-,
-
-    slot_1
-
-does not exist. Trying to use this slot will result in an error.
+In the method `example_exemplar.example_method()`, `slot_1` does not exist. Trying to use this slot will result in an error.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

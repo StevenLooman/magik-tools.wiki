@@ -15,23 +15,7 @@
     $
     
 
-The invocation
-
-    a.m()
-
-uses arguments of type
-
-    sw:integer
-
-and
-
-    sw:symbol
-
-, while the callable expects
-
-    sw:integer
-
-twice, as documented.
+The invocation `a.m()` uses arguments of type `sw:integer` and `sw:symbol`, while the callable expects `sw:integer` twice, as documented.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

@@ -14,27 +14,7 @@
     $
     
 
-In the above example, we are trying to compare two different types:
-
-    sw:integer
-
-and
-
-    sw:unset
-
-. Given that the type definition of
-
-    param1
-
-is
-
-    sw:integer
-
-, it can never be
-
-    sw:unset
-
-.
+In the above example, we are trying to compare two different types: `sw:integer` and `sw:unset`. Given that the type definition of `param1` is `sw:integer`, it can never be `sw:unset`.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

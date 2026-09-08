@@ -11,15 +11,7 @@
     $
     
 
-This will raise an issue, because the
-
-    test_exemplar_from_another_module
-
-might not be loaded, as the module containing this example code does not require the module which supplies the
-
-    test_exemplar_from_another_module
-
-.
+This will raise an issue, because the `test_exemplar_from_another_module` might not be loaded, as the module containing this example code does not require the module which supplies the `test_exemplar_from_another_module`.
 
 ## Options
 

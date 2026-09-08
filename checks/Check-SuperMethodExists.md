@@ -8,11 +8,7 @@
     _endmethod
     
 
-In the above example,
-
-    _super.nonexistent()
-
-calls a method that does not exist on the parent type. This will result in a runtime error.
+In the above example, `_super.nonexistent()` calls a method that does not exist on the parent type. This will result in a runtime error.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

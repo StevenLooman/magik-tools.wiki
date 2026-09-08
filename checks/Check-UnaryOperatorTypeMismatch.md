@@ -9,19 +9,7 @@
     _endmethod
     
 
-In the above example,
-
-    +x
-
-maps to the unary method
-
-    unary_plus
-
-. When that method is not available for
-
-    sw:symbol
-
-, the result type is undefined and can cause runtime failures.
+In the above example, `+x` maps to the unary method `unary_plus`. When that method is not available for `sw:symbol`, the result type is undefined and can cause runtime failures.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

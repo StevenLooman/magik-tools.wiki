@@ -17,15 +17,7 @@
     $
     
 
-In the example, the use of
-
-    example_exemplar
-
-is marked as deprecated, as the exemplar itself is marked as deprecated using the
-
-    _pragma(classify_level=deprecated)
-
-directive.
+In the example, the use of `example_exemplar` is marked as deprecated, as the exemplar itself is marked as deprecated using the `_pragma(classify_level=deprecated)` directive.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

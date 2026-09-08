@@ -10,11 +10,7 @@
     $
     
 
-The global
-
-    non_existing_exemplar
-
-in the example above does not exist.
+The global `non_existing_exemplar` in the example above does not exist.
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.
