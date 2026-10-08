@@ -11,5 +11,7 @@
 
 In the above example, `+x` maps to the unary method `unary_plus`. When that method is not available for `sw:symbol`, the result type is undefined and can cause runtime failures.
 
+`_scatter x` is not reported when `for_scatter()` of `x` declares a result: its values are then unknown only because the element type of `x` is.
+
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.
