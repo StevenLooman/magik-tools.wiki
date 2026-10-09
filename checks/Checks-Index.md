@@ -19,6 +19,7 @@
 - **[formatting](Check-Formatting)**
 - **[hides-variable](Check-HidesVariable)**
 - **[import-missing-definition](Check-ImportMissingDefinition)**
+- **[invalid-assignment-target](Check-InvalidAssignmentTarget)**
 - **[leave-in-protection](Check-LeaveInProtection)**
 - **[lhs-rhs-comparator-equal](Check-LhsRhsComparatorEqual)**
 - **[line-length](Check-LineLength)**
