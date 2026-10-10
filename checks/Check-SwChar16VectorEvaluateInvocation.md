@@ -1,5 +1,5 @@
 <!-- markdownlint-disable MD013 MD024 -->
-# `sw-char16vector-evaluate-invocation` - Use of sw:char16_vector.evaluate()
+# `sw-char16-vector-evaluate-invocation` - Use of sw:char16_vector.evaluate()
 
 ## Explanation
 

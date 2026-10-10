@@ -24,6 +24,7 @@
 - **[lhs-rhs-comparator-equal](Check-LhsRhsComparatorEqual)**
 - **[line-length](Check-LineLength)**
 - **[local-import-procedure](Check-LocalImportProcedure)**
+- **[magic-number](Check-MagicNumber)**
 - **[method-complexity](Check-MethodComplexity)**
 - **[method-line-count](Check-MethodLineCount)**
 - **[missing-pragma](Check-MissingPragma)**
@@ -77,7 +78,7 @@
 - **[slot-default-value-matches-type-doc](Check-SlotDefaultValueMatchesTypeDoc)**
 - **[slot-exists](Check-SlotExists)**
 - **[super-method-exists](Check-SuperMethodExists)**
-- **[sw-char16vector-evaluate-invocation](Check-SwChar16VectorEvaluateInvocation)**
+- **[sw-char16-vector-evaluate-invocation](Check-SwChar16VectorEvaluateInvocation)**
 - **[system-command-use-simple-vector](Check-SystemCommandUseSimpleVector)**
 - **[type-doc-type-exists](Check-TypeDocTypeExists)**
 - **[unary-operator-type-mismatch](Check-UnaryOperatorTypeMismatch)**
