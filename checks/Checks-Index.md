@@ -2,6 +2,7 @@
 
 ## Magik checks
 
+- **[comment-ratio](Check-CommentRatio)**
 - **[commented-code](Check-CommentedCode)**
 - **[duplicate-method-in-file](Check-DuplicateMethodInFile)**
 - **[emit-in-loop](Check-EmitInLoop)**
