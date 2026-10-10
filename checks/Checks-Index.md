@@ -8,6 +8,7 @@
 - **[emit-in-loop](Check-EmitInLoop)**
 - **[emit-or-leave-result-unused](Check-EmitOrLeaveResultUnused)**
 - **[empty-block](Check-EmptyBlock)**
+- **[exemplar-file-name-mismatch](Check-ExemplarFileNameMismatch)**
 - **[exemplar-slot-count](Check-ExemplarSlotCount)**
 - **[file-method-count](Check-FileMethodCount)**
 - **[file-must-start-with-package-statement](Check-FileMustStartWithPackageStatement)**
