@@ -107,5 +107,17 @@
 - **[load-list-entry-exists](Check-LoadListEntryExists)**
 - **[load-list-syntax-error](Check-LoadListSyntaxError)**
 
+## Message file checks
+
+- **[message-file-must-start-with-text-encoding](Check-MessageFileMustStartWithTextEncoding)**
+- **[message-invalid-escape](Check-MessageInvalidEscape)**
+- **[message-syntax-error](Check-MessageSyntaxError)**
+
+## Translation file checks
+
+- **[translation-file-must-start-with-text-encoding](Check-TranslationFileMustStartWithTextEncoding)**
+- **[translation-ignored-field](Check-TranslationIgnoredField)**
+- **[translation-syntax-error](Check-TranslationSyntaxError)**
+
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.
