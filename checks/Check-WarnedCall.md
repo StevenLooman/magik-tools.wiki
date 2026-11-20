@@ -8,6 +8,11 @@
     remove_exemplar(:exemplar)
     
 
+## Compliant Code Example
+
+    stream.write(variable)
+    
+
 ## Options
 
 | Option | Default value | Description |

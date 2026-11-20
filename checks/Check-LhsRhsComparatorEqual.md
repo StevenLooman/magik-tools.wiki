@@ -5,7 +5,15 @@
 
     _if "abc" = "abc"
     _then
-      ...
+      write("equal")
+    _endif
+    
+
+## Compliant Code Example
+
+    _if name = "abc"
+    _then
+      write("equal")
     _endif
     
 

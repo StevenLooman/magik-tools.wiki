@@ -3,7 +3,17 @@
 
 ## Non-compliant Code Example
 
-    _dynamic !current_grs! << grs
+    _method map_plugin.draw_on(grs)
+        _dynamic !current_grs! << grs
+        _self.draw_parcels()
+    _endmethod
+    
+
+## Compliant Code Example
+
+    _method map_plugin.draw_on(grs)
+        _self.draw_parcels(grs)
+    _endmethod
     
 
 ## Options

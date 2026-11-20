@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `invocation-argument-type-matches-parameter-type` - Invocation argument type does not match parameter type
 
-## Explanation
+## Non-compliant Code Example
 
     _method a.m(param1, param2)
         ## @param {sw:integer} param1
@@ -11,6 +11,20 @@
     
     _block
         a.m(1, :a)
+    _endblock
+    $
+    
+
+## Compliant Code Example
+
+    _method a.m(param1, param2)
+        ## @param {sw:integer} param1
+        ## @param {sw:integer} param2
+    _endmethod
+    $
+    
+    _block
+        a.m(1, 2)
     _endblock
     $
     

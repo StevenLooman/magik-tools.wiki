@@ -1,12 +1,21 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `inheritance-cycle` - Inheritance cycle
 
-## Explanation
+## Non-compliant Code Example
 
     def_slotted_exemplar(:child, {}, :parent)
     $
     
     def_slotted_exemplar(:parent, {}, :child)
+    $
+    
+
+## Compliant Code Example
+
+    def_slotted_exemplar(:child, {}, :parent)
+    $
+    
+    def_slotted_exemplar(:parent, {})
     $
     
 

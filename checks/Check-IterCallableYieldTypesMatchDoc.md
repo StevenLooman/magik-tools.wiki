@@ -12,9 +12,9 @@ Verifies that the `@loop` type annotations in an iter callable's documentation m
 
 Yield slots whose type is unknown (e.g. from an unresolved method call) are skipped for mismatch reporting; those are covered by _UndefinedMethodCallResultTypedCheck_.
 
-## Examples
+Type mismatch: the callable is documented to yield `float` but actually yields `integer`.
 
-### Type mismatch
+## Non-compliant Code Example
 
     _iter _method example_exemplar.example_method()
         ## @loop {float}
@@ -22,27 +22,51 @@ Yield slots whose type is unknown (e.g. from an unresolved method call) are skip
     _endmethod
     
 
-Raises an issue because the callable is documented to yield `float` but actually yields `integer`.
+## Compliant Code Example
 
-### Missing @loop
+    _iter _method example_exemplar.example_method()
+        ## @loop {integer}
+        _loopbody(1)
+    _endmethod
+    
+
+Missing @loop: the iter callable yields a value but has no `@loop` annotation.
+
+## Non-compliant Code Example
 
     _iter _method example_exemplar.example_method()
         _loopbody(1)
     _endmethod
     
 
-Raises an issue because the iter callable yields a value but has no `@loop` annotation.
+## Compliant Code Example
 
-### @loop on non-iter callable
+    _iter _method example_exemplar.example_method()
+        ## @loop {integer}
+        _loopbody(1)
+    _endmethod
+    
+
+@loop on non-iter callable: `@loop` is only valid on iter callables.
+
+## Non-compliant Code Example
 
     _method example_exemplar.example_method()
         ## @loop {integer}
     _endmethod
     
 
-Raises an issue because `@loop` is only valid on iter callables.
+## Compliant Code Example
 
-### @loop without a type
+    _iter _method example_exemplar.example_method()
+        ## @loop {integer}
+        _loopbody(1)
+    _endmethod
+    
+
+@loop without a type: the type in a `@loop` annotation is optional in the grammar: the wrapped description line parses as a second, untyped `@loop` declaration. Untyped annotations are discarded before any type comparison, so without this check the mistake goes unnoticed while the callable is recorded as yielding two values. Wrapping the line elsewhere resolves it.
+
+## Non-compliant Code Example
 
     _iter _method example_exemplar.example_method()
         ## @loop {integer} the value, which
@@ -51,7 +75,14 @@ Raises an issue because `@loop` is only valid on iter callables.
     _endmethod
     
 
-Raises an issue because the type in a `@loop` annotation is optional in the grammar: the wrapped description line parses as a second, untyped `@loop` declaration. Untyped annotations are discarded before any type comparison, so without this check the mistake goes unnoticed while the callable is recorded as yielding two values.
+## Compliant Code Example
+
+    _iter _method example_exemplar.example_method()
+        ## @loop {integer} the value, which @loop
+        ## must be yielded one at a time
+        _loopbody(1)
+    _endmethod
+    
 
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

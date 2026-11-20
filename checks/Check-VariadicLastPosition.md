@@ -5,9 +5,9 @@
 
 A variadic `@return` or `@loop` annotation (a type ending in `...`) represents zero or more trailing values. Only the last entry of each kind may be variadic; any earlier entry must specify a single non-variadic type.
 
-## Examples
+A variadic `@return` must follow the fixed ones:
 
-### Variadic @return in non-last position (raises an issue)
+## Non-compliant Code Example
 
     _method example_exemplar.example_method()
         ## @return {sw:integer...} variadic, but not last
@@ -15,7 +15,7 @@ A variadic `@return` or `@loop` annotation (a type ending in `...`) represents z
     _endmethod
     
 
-### Variadic @return as the last (no issue)
+## Compliant Code Example
 
     _method example_exemplar.example_method()
         ## @return {sw:symbol} a fixed value
@@ -23,12 +23,23 @@ A variadic `@return` or `@loop` annotation (a type ending in `...`) represents z
     _endmethod
     
 
-### Variadic @loop in non-last position (raises an issue)
+The same holds for `@loop`:
+
+## Non-compliant Code Example
 
     _iter _method example_exemplar.example_iter()
         ## @loop {sw:integer...} variadic, but not last
         ## @loop {sw:symbol} after variadic
         _loopbody(1, :a)
+    _endmethod
+    
+
+## Compliant Code Example
+
+    _iter _method example_exemplar.example_iter()
+        ## @loop {sw:symbol} a fixed value
+        ## @loop {sw:integer...} variadic tail
+        _loopbody(:a, 1)
     _endmethod
     
 

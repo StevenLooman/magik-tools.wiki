@@ -9,5 +9,13 @@
     _endmethod
     
 
+## Compliant Code Example
+
+    _method a.b
+      write(10)
+      _return 10
+    _endmethod
+    
+
 > [!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

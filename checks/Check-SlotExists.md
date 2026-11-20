@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `slot-exists` - Slot Exists
 
-## Explanation
+## Non-compliant Code Example
 
     ## Example exemplar.
     def_slotted_exemplar(
@@ -11,8 +11,22 @@
             })
     
     _method example_exemplar.example_method()
-        ## This assignment will raise an issue, because slot_1 does not exist.
         .slot_1 << 12345
+    _endmethod
+    $
+    
+
+## Compliant Code Example
+
+    ## Example exemplar.
+    def_slotted_exemplar(
+            :example_exemplar,
+            {
+                {:slot_a, _unset}
+            })
+    
+    _method example_exemplar.example_method()
+        .slot_a << 12345
     _endmethod
     $
     

@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `assigned-type-does-not-match-slot-type` - Assigned type does not match slot type
 
-## Explanation
+## Non-compliant Code Example
 
     ## Example exemplar.
     ## @slot {sw:rope} slot_1
@@ -12,8 +12,23 @@
             })
     
     _method example_exemplar.example_method()
-        ## This assignment will raise an issue, because slot_1 is declared as sw:rope, but we are assigning an sw:integer.
         .slot_1 << 12345
+    _endmethod
+    $
+    
+
+## Compliant Code Example
+
+    ## Example exemplar.
+    ## @slot {sw:rope} slot_1
+    def_slotted_exemplar(
+            :example_exemplar,
+            {
+                {:slot_1, sw:rope}
+            })
+    
+    _method example_exemplar.example_method()
+        .slot_1 << rope.new()
     _endmethod
     $
     

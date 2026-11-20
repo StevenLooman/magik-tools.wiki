@@ -1,10 +1,17 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `multiple-assignment-count-mismatch` - Multiple assignment count mismatch
 
-## Explanation
+## Non-compliant Code Example
 
     _method a.b
         (x, y, z) << (1, 2)
+    _endmethod
+    
+
+## Compliant Code Example
+
+    _method a.b
+        (x, y) << (1, 2)
     _endmethod
     
 

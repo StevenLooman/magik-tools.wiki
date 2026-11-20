@@ -9,6 +9,17 @@
     _endif
     
 
+## Compliant Code Example
+
+    _if a
+    _then
+      _return b
+    _elif c
+    _then
+      _return d
+    _endif
+    
+
 ## Options
 
 | Option | Default value | Description |

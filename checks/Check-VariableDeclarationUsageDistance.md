@@ -1,15 +1,32 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `variable-declaration-usage-distance` - Distance between a variable declaration and its first usage
 
-## Non-compliant Code Example, max distance is 5
+By default, a distance of more than 5 statements is reported.
 
-    _local a << 10
-    do_something_unrelated()  # distance to a is 1
-    do_something_unrelated()  # distance to a is 2
-    do_something_unrelated()  # distance to a is 3
-    do_something_unrelated()  # distance to a is 4
-    do_something_unrelated()  # distance to a is 5
-    show(a)                   # distance to a is 6
+## Non-compliant Code Example
+
+    _method example.run()
+        _local a << 10
+        do_something_unrelated()  # distance to a is 1
+        do_something_unrelated()  # distance to a is 2
+        do_something_unrelated()  # distance to a is 3
+        do_something_unrelated()  # distance to a is 4
+        do_something_unrelated()  # distance to a is 5
+        show(a)                   # distance to a is 6
+    _endmethod
+    
+
+## Compliant Code Example
+
+    _method example.run()
+        do_something_unrelated()
+        do_something_unrelated()
+        do_something_unrelated()
+        do_something_unrelated()
+        do_something_unrelated()
+        _local a << 10
+        show(a)                   # distance to a is 1
+    _endmethod
     
 
 ## Options

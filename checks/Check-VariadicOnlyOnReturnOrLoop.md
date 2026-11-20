@@ -3,30 +3,44 @@
 
 ## Explanation
 
-The variadic marker `...` describes "zero or more values of T". It is meaningful on `@return` (a method returning 0..N values) and on `@loop` (a `_loopbody` emitting 0..N values per iteration), but not on `@param` or `@slot`.
+The variadic marker `...` describes "zero or more values of T". It is meaningful on `@return` (a method returning 0..N values) and on `@loop` (a `_loopbody` emitting 0..N values per iteration), such as `## @loop {sw:integer...}` on an iter method, but not on `@param` or `@slot`.
 
-## Examples
+Variadic on @param: declare the element type of a gathered parameter.
 
-### Variadic on @param (raises an issue)
+## Non-compliant Code Example
 
     _method example_exemplar.example_method(_gather args)
         ## @param {sw:integer...} args
     _endmethod
     
 
-### Correct: declare the element type (no issue)
+## Compliant Code Example
 
     _method example_exemplar.example_method(_gather args)
         ## @param {sw:integer} args
     _endmethod
     
 
-### Variadic on @return or @loop (no issue)
+Variadic on @slot: a slot holds one value; declare a collection type for many.
 
-    _iter _method example_exemplar.example_iter()
-        ## @loop {sw:integer...}
-        _loopbody(1)
-    _endmethod
+## Non-compliant Code Example
+
+    ## @slot {sw:integer...} values
+    def_slotted_exemplar(:example_exemplar,
+        {
+            {:values, _unset}
+        })
+    $
+    
+
+## Compliant Code Example
+
+    ## @slot {sw:simple_vector} values
+    def_slotted_exemplar(:example_exemplar,
+        {
+            {:values, _unset}
+        })
+    $
     
 
 > [!NOTE]

@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `deprecated-type-usage` - Deprecated type usage
 
-## Explanation
+## Non-compliant Code Example
 
     _pragma(classify_level=deprecated)
     ## Example exemplar.
@@ -13,6 +13,30 @@
     
     _block
         example_exemplar.example_method()
+    _endblock
+    $
+    
+
+## Compliant Code Example
+
+    _pragma(classify_level=deprecated)
+    ## Example exemplar.
+    def_slotted_exemplar(
+            :example_exemplar,
+            {
+            })
+    $
+    
+    _pragma(classify_level=basic)
+    ## Replacement of example_exemplar.
+    def_slotted_exemplar(
+            :new_example_exemplar,
+            {
+            })
+    $
+    
+    _block
+        new_example_exemplar.example_method()
     _endblock
     $
     

@@ -5,7 +5,17 @@
 
     _method exemplar.method
       _proc@nested_proc()
-        _import missing_var
+        _import value
+      _endproc
+    _endmethod
+    
+
+## Compliant Code Example
+
+    _method exemplar.method
+      _local value << 10
+      _proc@nested_proc()
+        _import value
       _endproc
     _endmethod
     

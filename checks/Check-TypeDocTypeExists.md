@@ -1,11 +1,19 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `type-doc-type-exists` - Type-doc Type Exists
 
-## Explanation
+## Non-compliant Code Example
 
     _method a.b(p1)
         ## @param {user:non_existing_exemplar} p1
         ## @return {user:non_existing_exemplar}
+    _endmethod
+    
+
+## Compliant Code Example
+
+    _method a.b(p1)
+        ## @param {sw:integer} p1
+        ## @return {sw:integer}
     _endmethod
     
 

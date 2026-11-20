@@ -1,10 +1,18 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `method-exists` - Method Exists
 
-## Explanation
+## Non-compliant Code Example
 
     _block
         rope.non_existing_method()
+    _endblock
+    $
+    
+
+## Compliant Code Example
+
+    _block
+        rope.new()
     _endblock
     $
     

@@ -1,10 +1,29 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `undefined-method-call-result` - Undefined method call result
 
-## Explanation
+## Non-compliant Code Example
 
+    _method example_exemplar.example_method()
+        _return 1
+    _endmethod
+    $
+    
     _block
-        _local var << example_exemplar.undefined_method_call_result_example()
+        _local var << example_exemplar.example_method()
+    _endblock
+    $
+    
+
+## Compliant Code Example
+
+    _method example_exemplar.example_method()
+        ## @return {sw:integer} An example value.
+        _return 1
+    _endmethod
+    $
+    
+    _block
+        _local var << example_exemplar.example_method()
     _endblock
     $
     

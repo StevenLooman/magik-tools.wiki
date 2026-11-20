@@ -1,10 +1,38 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `module-required-for-global` - Module required for used global
 
-## Explanation
+In the examples below, the global `test_exemplar_from_another_module` is defined in module `another_module`. Each example shows the `module.def` of the module and a source file in it, each introduced by a comment line naming the file.
 
-    # Inside a module which does NOT require the appropriate module to get
-    # the test_exemplar_from_another_module global variable.
+## Non-compliant Code Example
+
+    # example_module/module.def
+    example_module 1
+    
+    description
+            Example module
+    end
+    
+    # example_module/source/example.magik
+    _block
+        _local var << test_exemplar_from_another_module
+    _endblock
+    $
+    
+
+## Compliant Code Example
+
+    # example_module/module.def
+    example_module 1
+    
+    description
+            Example module
+    end
+    
+    requires
+            another_module
+    end
+    
+    # example_module/source/example.magik
     _block
         _local var << test_exemplar_from_another_module
     _endblock

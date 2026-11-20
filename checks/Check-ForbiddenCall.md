@@ -6,6 +6,11 @@
     print(variable)
     
 
+## Compliant Code Example
+
+    variable.print_on(!output!)
+    
+
 ## Options
 
 | Option | Default value | Description |

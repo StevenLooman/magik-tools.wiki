@@ -5,14 +5,22 @@ Software can be structured in such a way that product A provides the base softwa
 
 Please do note that it might be required to add both the `sw` and `user` packages, as the actual reference will be resolved at compile time. The check cannot determine the current state of the session. To be exact, it is recommended that you specify the parent through the global reference, i.e., `@sw:rwo_record`
 
-## Non-compliant Code Example
+The examples below are in product B, where it is forbidden to inherit from `sw:rwo_record`.
 
-A non-compliant code exemplar can be as follows, when it is forbidden to inherit from `sw:rwo_record`.
+## Non-compliant Code Example
 
     def_slotted_exemplar(
         :test_exemplar,
         {},
         :rwo_record)
+    
+
+## Compliant Code Example
+
+    def_slotted_exemplar(
+        :test_exemplar,
+        {},
+        :plugin)
     
 
 ## Options

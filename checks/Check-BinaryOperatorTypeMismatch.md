@@ -1,11 +1,20 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `binary-operator-type-mismatch` - Binary operator type mismatch
 
-## Explanation
+## Non-compliant Code Example
 
     _method a.b
         _local x << :symbol
         _local y << :symbol + 1
+        x +<< 1
+    _endmethod
+    
+
+## Compliant Code Example
+
+    _method a.b
+        _local x << 1
+        _local y << x + 1
         x +<< 1
     _endmethod
     

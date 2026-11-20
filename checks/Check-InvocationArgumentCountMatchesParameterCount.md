@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD013 MD024 -->
 # `invocation-argument-count-matches-parameter-count` - Invocation argument count matches parameter count
 
-## Explanation
+## Non-compliant Code Example
 
     _method a.m(param1, param2)
     _endmethod
@@ -9,6 +9,18 @@
     
     _block
         a.m(1)
+    _endblock
+    $
+    
+
+## Compliant Code Example
+
+    _method a.m(param1, param2)
+    _endmethod
+    $
+    
+    _block
+        a.m(1, 2)
     _endblock
     $
     
